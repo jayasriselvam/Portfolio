@@ -21,7 +21,7 @@ HTML5 · CSS3 · JavaScript (ES6+) · Bootstrap 5 · Bootstrap Icons · Google F
 
 ## Before publishing: checklist
 
-1. **GitHub link:** in `script.js`, replace `YOUR-GITHUB-USERNAME` in `CONFIG.github`. The GitHub icons stay hidden until you do.
+1. **GitHub link:** in `script.js`, 'jayasriselvam` in `CONFIG.github`. The GitHub icons stay hidden until you do.
 2. **Project links:** in `script.js`, fill in `live` and `code` for each project in `PROJECTS`.
 3. **Resume:** save your resume as `resume.pdf` in this folder (the "Download resume" button points to it).
 4. **Photo (optional):** save a photo as `photo.jpg` in this folder. It replaces the "JS" initials automatically.
